@@ -1,5 +1,8 @@
 {
   "dependencies": {
+    "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
+    "com.meta.xr.sdk.core": "210.0.0",
+    "com.meta.xr.sdk.interaction.ovr": "210.0.0",
     "com.unity.ai.assistant": "2.23.0-pre.1",
     "com.unity.ai.inference": "2.6.1",
     "com.unity.collab-proxy": "2.15.0",
